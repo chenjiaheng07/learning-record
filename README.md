@@ -1,2 +1,1 @@
-# learning-record
-my learning journey
+这是我第一次使用GitHub，我刚刚创建了一个项目，学会了创建仓库
